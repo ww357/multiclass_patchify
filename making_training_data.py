@@ -133,7 +133,7 @@ def patchify_mask(input_map, mask_output_dir, patch_size):
 
             # Saving patches as PNG
             patch_img = Image.fromarray(patch.astype(np.uint8))
-            patch_filename = f"patch_{i}_{j}.png"
+            patch_filename = f"{map_name}_{i}_{j}.png"
             patch_img.save(os.path.join(mask_output_dir, patch_filename))
 
             count += 1
@@ -182,7 +182,7 @@ def patchify_map(map_name, image_output_dir, patch_size):
 
             # Save as grayscale PNG
             patch_img = Image.fromarray(patch)
-            patch_filename = f"patch_{i}_{j}.png"
+            patch_filename = f"{map_name}_{i}_{j}.png"
             patch_img.save(os.path.join(image_output_dir, patch_filename))
 
             count += 1
